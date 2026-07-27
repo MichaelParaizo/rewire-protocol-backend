@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sS -G https://start.spring.io/starter.zip --data-urlencode type=maven-project --data-urlencode language=java --data-urlencode bootVersion=4.1.0 --data-urlencode baseDir=backend --data-urlencode groupId=com.rewire --data-urlencode artifactId=backend --data-urlencode name=rewire-backend --data-urlencode 'description=REWIRE backend API' --data-urlencode packageName=com.rewire.backend --data-urlencode packaging=jar --data-urlencode javaVersion=21 --data-urlencode dependencies=web,data-jpa,postgresql,security,validation,lombok -o /tmp/rewire-backend.zip -w 'HTTP:%{http_code} SIZE:%{size_download}\\\\n')",
+      "Bash(./mvnw -q clean compile)",
+      "Bash(echo \"EXIT:$?\")"
+    ]
+  }
+}
